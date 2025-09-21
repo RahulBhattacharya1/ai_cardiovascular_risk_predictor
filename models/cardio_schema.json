@@ -1,0 +1,24 @@
+{
+  "expected_columns": [
+    "age",
+    "height",
+    "weight",
+    "ap_hi",
+    "ap_lo",
+    "bmi",
+    "pulse_pressure",
+    "gender",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "version_pins": {
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.4.2",
+    "joblib": "1.3.2"
+  },
+  "notes": "age is in days; Streamlit app will convert years->days before building the DataFrame."
+}
